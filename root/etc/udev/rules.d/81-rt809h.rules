@@ -1,0 +1,6 @@
+# RT809H / RT809HSE Universal Programmer (chip FTDI FT2232H)
+
+SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6010", ATTR{manufacturer}=="RETOOLS", ATTR{product}=="Mstar USB Debug Tool", MODE="0666", TAG+="uaccess"
+
+ACTION=="bind", SUBSYSTEM=="usb", DRIVER=="ftdi_sio", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", ATTRS{manufacturer}=="RETOOLS", ATTRS{product}=="Mstar USB Debug Tool", ATTR{bInterfaceNumber}=="00", RUN+="/bin/sh -c 'echo -n $kernel > /sys/bus/usb/drivers/ftdi_sio/unbind'"
+
