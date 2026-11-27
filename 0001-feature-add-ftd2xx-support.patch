@@ -1,0 +1,20 @@
+--- a/configure
++++ b/configure
+@@ -22152,6 +22152,7 @@ wine_fn_config_makefile dlls/fltlib enable_fltlib
+ wine_fn_config_makefile dlls/fltmgr.sys enable_fltmgr_sys
+ wine_fn_config_makefile dlls/fntcache enable_fntcache
+ wine_fn_config_makefile dlls/fontsub enable_fontsub
++wine_fn_config_makefile dlls/ftd2xx enable_ftd2xx
+ wine_fn_config_makefile dlls/fusion enable_fusion
+ wine_fn_config_makefile dlls/fusion/tests enable_tests
+ wine_fn_config_makefile dlls/fwpuclnt enable_fwpuclnt
+--- a/configure.ac
++++ b/configure.ac
+@@ -2683,6 +2683,7 @@ WINE_CONFIG_MAKEFILE(dlls/fltlib)
+ WINE_CONFIG_MAKEFILE(dlls/fltmgr.sys)
+ WINE_CONFIG_MAKEFILE(dlls/fntcache)
+ WINE_CONFIG_MAKEFILE(dlls/fontsub)
++WINE_CONFIG_MAKEFILE(dlls/ftd2xx)
+ WINE_CONFIG_MAKEFILE(dlls/fusion)
+ WINE_CONFIG_MAKEFILE(dlls/fusion/tests)
+ WINE_CONFIG_MAKEFILE(dlls/fwpuclnt)
